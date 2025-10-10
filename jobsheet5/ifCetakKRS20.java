@@ -8,12 +8,10 @@ public class ifCetakKRS20{
         System.out.println("--- Cetak KRS SIAKAD ---");
         System.out.println("Apakah UKT sudah lunas? (true/false): ");
         boolean uktLunas = sc.nextBoolean();
-        if (uktLunas) {
-            System.out.println("Pembayaran UKT terverifikasi");
-            System.out.println("Silakan cetak KRS dan minta tanda tangan DPA");
-        } else {
-            System.out.println("Pembayaran UKT tidak terverifikasi");
-            System.out.println("Silahkan lunasi UKT terlebih dahulu");
+        String pesan;
+        pesan = (uktLunas==true)? "Cetak KRS" : "Bayar UKT terlebih dahulu";
+        System.out.println(pesan);
+        sc.close();
 }
     }
-}
+
